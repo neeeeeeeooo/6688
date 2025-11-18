@@ -1,0 +1,24 @@
+{
+  "name": "otc-pc-chat",
+  "version": "1.6.5",
+  "private": true,
+  "description": "",
+  "maintainers": [
+    "hkpg"
+  ],
+  "author": {
+    "name": "hkpg"
+  },
+  "main": "background.js",
+  "dependencies": {
+    "electron-screenshots": "^0.1.2",
+    "electron-store": "^4.0.0",
+    "mime-types": "^2.1.35"
+  },
+  "optionalDependencies": {
+    "electron-clipboard-ex": "^1.3.3"
+  },
+  "resolutions": {
+    "vue-cli-plugin-electron-builder/electron-builder": "22.14.5"
+  }
+}
